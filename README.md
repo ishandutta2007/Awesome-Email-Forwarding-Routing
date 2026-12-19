@@ -1,6 +1,6 @@
 # Awesome-Email-Forwarding-Routing
 
-# Top Email Forwarding & Routing Ecosystem
+## Top Email Forwarding & Routing Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Custom Domain Aliasing, Transactional Delivery & Self-Hosted Mail Routing*  
