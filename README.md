@@ -1,26 +1,41 @@
-# Awesome-Email-Forwarding-Routing
+<div align="center">
 
-## Top Email Forwarding & Routing Ecosystem
+![Awesome Email Forwarding & Routing](assets/banner.svg)
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Custom Domain Aliasing, Transactional Delivery & Self-Hosted Mail Routing*  
-**Last updated: March 2026**
+# ✉️ Awesome Email Forwarding & Routing
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Email Forwarding & Routing**. These tools help organizations receive and send email on custom domains—covering everything from free forwarding services that route `you@yourdomain.com` to an existing inbox, to transactional email APIs that deliver application notifications at scale, and self-hosted MTA stacks that put you in full control of the routing layer.
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Email-Forwarding-Routing/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Email-Forwarding-Routing?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Email-Forwarding-Routing/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
-**Examples** include Cloudflare Email Routing, ImprovMX, Forward Email, Mailgun, SendGrid, Resend, Amazon SES, and Ovoo (the category leaders).
+**Curated List of SaaS Platforms & Open-Source GitHub Projects for Custom Domain Email Forwarding, Aliasing, Transactional Email APIs & Self-Hosted Mail Routing** 🚀  
+*Last updated: December 2026*
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted email aliasing, open-source MTA configuration, and community-driven mail routing—ideal for privacy-conscious users and teams seeking data sovereignty, avoiding per-email delivery fees, and maintaining full control over their mail flow. The open-source landscape is genuinely functional: **Ovoo** provides a self-hosted anonymous email aliasing service with a REST API and Postfix milter integration , while **Forward Email's free tier** offers unlimited inbound forwarding with regex filtering and webhook delivery .
+</div>
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+---
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Email Forwarding, Custom Domain Aliasing, Transactional Email Delivery, and Self-Hosted Mail Routing**. Whether you need free inbound email forwarding (`you@yourdomain.com` → your inbox), a developer-friendly transactional email API, or a self-hosted MTA stack for full data sovereignty, this guide compares pricing, free tier limits, company scale, and GitHub popularity.
 
-## SaaS/Hosted Platforms
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+The global email infrastructure, transactional email API, and mail routing market is estimated at **$3B–$5B+ annually** (part of the broader $15B+ email marketing and messaging ecosystem), driven by SaaS notifications, custom domain aliasing, and privacy-focused email routing. The sector is **moderately fragmented**: hyperscalers and established CPaaS/infrastructure giants (Amazon SES, Twilio SendGrid, Sinch Mailgun, Cloudflare) capture the majority of high-volume enterprise and developer traffic, while agile challengers (Resend) and bootstrapped/open-source specialists (Forward Email, ImprovMX, Stalwart, Postal) thrive by serving developer-experience, privacy, and cost-predictable niches.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Company Size (Revenue / Valuation) | Pricing (Starting Tier) | Free Tier Limits | Best For / Notes |
 | :--- | :--- | :--- | :--- | :--- |
@@ -32,37 +47,71 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[ImprovMX](https://improvmx.com/)** | **~$350K+ ARR** (at acquisition); **~$1.0M–$1.75M** est. valuation | **$50/year** (Light, up to 25 people, 150,000 receiving / 750 sending per month via SMTP) | **Free forever:** **500 emails/day receiving**, **0 sending** | Small teams wanting a low flat-rate forwarding plan with optional SMTP sending |
 | **[Forward Email](https://forwardemail.net/)** | **Bootstrapped** (undisclosed revenue; serves 500,000+ domains) | **$3/month** (Enhanced Protection, unlimited aliases, 10 GB pooled storage, DMARC, API access) | **Free forever:** **unlimited inbound forwarding**, 50 MB attachment limit, catch-all, regex filtering, webhooks (**0 outbound sending**) | Individuals and teams wanting unlimited aliases and privacy-focused forwarding without per-user pricing |
 
-## Open-Source GitHub Projects
+---
 
-- **[Ovoo](https://pkg.go.dev/github.com/ovoo/ovoo)**  
-  **The most complete self-hosted anonymous email aliasing and forwarding service.** **Go-based REST API** with a **Vue.js web interface** . **Two core concepts**: a **protected address** (your real inbox) and **aliases** (randomly generated addresses that forward to it) . **Replies keep your real email hidden** . **Three components**: **Ovoo API** (manages aliases, users, protected addresses, and custom domains with DNS verification), **Ovoo Milter** (implements Sendmail Milter protocol for Postfix—rewrites headers to forward incoming mail to the matching protected address), and **Ovoo Socketmap** (Postfix Socketmap protocol bridge for relay-domain validation) . **Authentication**: OIDC, API keys, or username/password . **Roadmap includes IaC for GCP, AWS, and VPS deployments** . **Best for privacy-conscious users and teams** wanting a self-hosted email aliasing service—essentially a self-hosted SimpleLogin/AnonAddy alternative with Postfix integration.
+## 🛠️ Open-Source GitHub Projects
 
-- **No open-source transactional email API exists** — **Delivering outbound email at scale requires IP reputation management, bounce processing, and ISP relationships** that are operational services, not software. Open-source projects can handle aliasing and forwarding (Ovoo) but the actual outbound delivery layer remains a commercial service.
+*Sorted by GitHub stars (descending). Click any star badge to view its stargazers.* ⭐
 
-### Additional Strong Open-Source Options
+- **[docker-mailserver](https://github.com/docker-mailserver/docker-mailserver)** <a href="https://github.com/docker-mailserver/docker-mailserver/stargazers"><img src="https://img.shields.io/github/stars/docker-mailserver/docker-mailserver?style=social&color=white" alt="docker-mailserver stars" /></a>  
+  Production-ready, fullstack but simple mail server (SMTP, IMAP, LDAP, Antispam, Antivirus, DKIM, DMARC) running in a single Docker container with easy virtual alias & forwarding configuration.
 
-- **Postfix + Dovecot + OpenDKIM + OpenDMARC** — **The de facto open-source MTA stack** for self-hosted email. Postfix handles SMTP routing and forwarding; Dovecot provides IMAP/POP3 storage; OpenDKIM signs outbound mail; OpenDMARC enforces DMARC policies. **Best for administrators wanting full control** over their mail routing layer—requires DNS configuration (SPF, DKIM, DMARC, PTR) and IP reputation management.
-- **Mailu** — **Container-first mail server suite** bundling Postfix, Dovecot, Rspamd, and a web admin panel. **Best for teams wanting a Docker-native mail stack** with forwarding and aliasing capabilities.
-- **docker-mailserver** — **Docker-based mail server** with POP3/IMAP/SMTP, DKIM signing, Rspamd spam filtering, and quota management. **Best for small teams** wanting a maintainable self-hosted mail server.
+- **[Postal](https://github.com/postalserver/postal)** <a href="https://github.com/postalserver/postal/stargazers"><img src="https://img.shields.io/github/stars/postalserver/postal?style=social&color=white" alt="Postal stars" /></a>  
+  A complete, open-source mail delivery platform for incoming & outgoing email—built for websites and web servers as a self-hosted alternative to SendGrid, Mailgun, or Postmark.
 
-**Frameworks for building custom systems**: The open-source path to email forwarding and routing is **aliasing + MTA**. Use **Ovoo** for a self-hosted aliasing service with Postfix integration, or **Postfix + Dovecot** for a full MTA stack. For transactional outbound delivery at scale, **Cloudflare Email Routing** (free inbound, low-cost outbound) or **Amazon SES** (lowest per-email cost) are the practical options—no open-source project replicates the IP reputation and deliverability infrastructure of commercial ESPs.
+- **[Stalwart Mail Server](https://github.com/stalwartlabs/mail-server)** <a href="https://github.com/stalwartlabs/mail-server/stargazers"><img src="https://img.shields.io/github/stars/stalwartlabs/mail-server?style=social&color=white" alt="Stalwart Mail Server stars" /></a>  
+  Modern, all-in-one, memory-safe mail & collaboration server written in Rust, supporting JMAP, IMAP4, POP3, and SMTP with built-in DMARC/DKIM/SPF, Sieve scripting, and flexible routing.
 
-## How to Contribute
+- **[Mailu](https://github.com/Mailu/Mailu)** <a href="https://github.com/Mailu/Mailu/stargazers"><img src="https://img.shields.io/github/stars/Mailu/Mailu?style=social&color=white" alt="Mailu stars" /></a>  
+  Container-first mail server suite bundling Postfix, Dovecot, Rspamd, and a web admin panel—ideal for teams wanting a Docker-native mail stack with forwarding and aliasing capabilities.
 
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+- **[SimpleLogin](https://github.com/simple-login/app)** <a href="https://github.com/simple-login/app/stargazers"><img src="https://img.shields.io/github/stars/simple-login/app?style=social&color=white" alt="SimpleLogin stars" /></a>  
+  Open-source email aliasing solution that lets you create unlimited email aliases, forward incoming mail to your real inbox, and reply anonymously without exposing your true address.
 
-Star the repo if you find it useful!
+- **[Maddy](https://github.com/foxcpp/maddy)** <a href="https://github.com/foxcpp/maddy/stargazers"><img src="https://img.shields.io/github/stars/foxcpp/maddy?style=social&color=white" alt="Maddy stars" /></a>  
+  Composable all-in-one mail server written in Go that replaces Postfix, Dovecot, OpenDKIM, and OpenDMARC with a single daemon and clean routing configuration.
 
-## Disclaimer
+- **[AnonAddy (addy.io)](https://github.com/anonaddy/anonaddy)** <a href="https://github.com/anonaddy/anonaddy/stargazers"><img src="https://img.shields.io/github/stars/anonaddy/anonaddy?style=social&color=white" alt="AnonAddy stars" /></a>  
+  Open-source anonymous email forwarding service designed to protect your privacy with custom domains, PGP/GPG encryption, and catch-all/regex alias routing.
 
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Email forwarding and routing services handle sensitive communications; **self-hosted options keep email data on your infrastructure**, while SaaS platforms transmit data to third parties. Review privacy policies and data residency requirements before routing production mail.
-- **Forwarding and transactional sending are different problems.** **Cloudflare Email Routing offers unlimited free inbound forwarding** but outbound sending to non-verified addresses requires Workers Paid . **Forward Email's free tier is forwarding-only**—no outbound sending, no storage . **ImprovMX's free tier allows 500 emails/day receiving but 0 sending** . **Mailgun, SendGrid, Resend, and Amazon SES are transactional sending platforms**—they deliver outbound email but do not provide inbound forwarding at the same scale. **Ovoo is the only open-source aliasing solution** with Postfix integration—it handles forwarding but not outbound delivery . **Validate whether you need inbound forwarding (Cloudflare, Forward Email, ImprovMX), outbound transactional sending (Mailgun, SendGrid, Resend, SES), or self-hosted aliasing (Ovoo)** before committing.
+- **[Forward Email](https://github.com/forwardemail/forwardemail.net)** <a href="https://github.com/forwardemail/forwardemail.net/stargazers"><img src="https://img.shields.io/github/stars/forwardemail/forwardemail.net?style=social&color=white" alt="Forward Email stars" /></a>  
+  100% open-source, privacy-focused email forwarding and hosting platform supporting custom domains, catch-all addresses, webhooks, and regex filtering.
+
+- **[Ovoo](https://github.com/ovoo/ovoo)** <a href="https://github.com/ovoo/ovoo/stargazers"><img src="https://img.shields.io/github/stars/ovoo/ovoo?style=social&color=white" alt="Ovoo stars" /></a>  
+  Self-hosted anonymous email aliasing and forwarding service featuring a Go-based REST API, Vue.js web UI, Postfix Milter integration, and Socketmap bridge.
+
+### 🧱 Traditional MTA Stack
+- **Postfix + Dovecot + OpenDKIM + OpenDMARC** — The de facto open-source MTA stack for self-hosted email. Postfix handles SMTP routing and forwarding; Dovecot provides IMAP/POP3 storage; OpenDKIM signs outbound mail; OpenDMARC enforces DMARC policies.
 
 ---
 
-**Made for developers, system administrators, and organizations building email routing infrastructure.**  
-Let's make email forwarding and routing more open, privacy-preserving, and cost-predictable.
+## 🤝 How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing table/list format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a PR with a short explanation.
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Email forwarding and routing services handle sensitive communications; **self-hosted options keep email data on your infrastructure**, while SaaS platforms transmit data to third parties. Review privacy policies and data residency requirements before routing production mail.
+- **Forwarding and transactional sending are different problems.** Validate whether you need inbound forwarding (Cloudflare, Forward Email, ImprovMX), outbound transactional sending (Mailgun, SendGrid, Resend, SES), or self-hosted aliasing/routing before committing.
+
+---
+
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Email-Forwarding-Routing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Email-Forwarding-Routing&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome Email Forwarding & Routing**! 🙏  
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
